@@ -1,0 +1,17 @@
+﻿{
+  "name": "evoevo-onchain-tools",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Node.js helper for EvoEvo 0G on-chain/API interactions with dry-run defaults.",
+  "main": "evoevo.js",
+  "type": "commonjs",
+  "scripts": {
+    "status": "node evoevo.js status",
+    "agents": "node evoevo.js agents",
+    "help": "node evoevo.js help"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "ethers": "^6.13.5"
+  }
+}
